@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Sortable Table with Date</title>
+</head>
+<body>
+  <main>
+    <h1>Animated sortable table</h1>
+    <table id="table" class="sort-table">
+      <thead>
+        <tr>
+          <th colspan="2">Dados</th>
+          <th colspan="2">Informações</th>
+          <th rowspan="2" class="filter-group-1">Peso</th>
+          <th rowspan="2" class="filter-group-2">Informações</th>
+          <th rowspan="2" class="filter-group-3">Perce.</th>
+          <th colspan="2" class="filter-group-4">Virg.</th>
+          <th rowspan="2" class="filter-group-5">Data</th>
+        </tr>
+        <tr>
+          <th>Nome</th>
+          <th>Usuário</th>
+          <th>Avaliação</th>
+          <th>Visitas</th>
+          <th class="filter-group-1" style="display: none;">Informações</th>
+          <th class="filter-group-2" style="display: none;">Informações</th>
+          <th class="filter-group-3" style="display: none;">Informações</th>
+          <th>Decimal</th>
+          <th>Virg</th>
+          <th class="filter-group-5" style="display: none;">Decimal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>João Silva</td>
+          <td>joaos</td>
+          <td>8/10</td>
+          <td>1250</td>
+          <td>BPeso 1</td>
+          <td>5</td>
+          <td>5%</td>
+          <td>2.3</td>
+          <td>2.3</td>
+          <td>2025-09-13</td>
+        </tr>
+        <tr>
+          <td>Maria Santos</td>
+          <td>marias</td>
+          <td>9/10</td>
+          <td>3400</td>
+          <td>APeso 2</td>
+          <td>2</td>
+          <td>2%</td>
+          <td>2.35</td>
+          <td>2.35</td>
+          <td>2024-05-21</td>
+        </tr>
+        <tr>
+          <td>Pedro Costa</td>
+          <td>pedroc</td>
+          <td>7/10</td>
+          <td>890</td>
+          <td>CPeso 3</td>
+          <td>8</td>
+          <td>8%</td>
+          <td>0.07</td>
+          <td>0.07</td>
+          <td>2025-01-12</td>
+        </tr>
+        <tr>
+          <td>Ana Oliveira</td>
+          <td>anao</td>
+          <td>9/10</td>
+          <td>2100</td>
+          <td>DPeso 4</td>
+          <td>3</td>
+          <td>3%</td>
+          <td>2.39</td>
+          <td>2.39</td>
+          <td>2025-03-03</td>
+        </tr>
+        <tr>
+          <td>Lucas Pereira</td>
+          <td>lucasp</td>
+          <td>6/10</td>
+          <td>2750</td>
+          <td>EPeso 5</td>
+          <td>9</td>
+          <td>9%</td>
+          <td>2.38</td>
+          <td>2.38</td>
+          <td>2025-06-15</td>
+        </tr>
+        <tr>
+          <td>Carla Mendes</td>
+          <td>carlam</td>
+          <td>10/10</td>
+          <td>1900</td>
+          <td>FPeso 6</td>
+          <td>1</td>
+          <td>1%</td>
+          <td>5.0</td>
+          <td>5.0</td>
+          <td>2025-09-10</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="index.js" defer></script>
+</body>
+</html>

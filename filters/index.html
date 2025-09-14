@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            table {
+                width: 100%;
+                padding: 2rem;
+            }
+
+            thead {
+                background-color: lightblue;
+                table-layout: fixed;
+            }
+
+            th,td {
+                border: 1px solid lightgray;
+            }
+            
+            .tabs {
+                width: 500px;
+                display: flex;
+                justify-content: space-between;
+                list-style-type: none;
+            }
+
+            .hidden {
+                display: none;
+            }
+
+            .active {
+                background-color: lightgreen;
+            }
+        </style>
+    </head>
+    <body>
+
+        <button id="filter-btn">Filter</button>
+
+        <div id="filter-container" class="hidden"></div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2" class="filter-hidden">Det</th>
+                    <th rowspan="2" class="filter-hidden">Det</th>
+                    <th colspan="2" class="filter-group-1">Pessoa</th>
+                    <th colspan="2" class="filter-group-2">Dados</th>
+                    <th colspan="2" class="filter-group-3 hidden">Registro</th>
+                    <th rowspan="2" class="filter-group-4 hidden">Categoria</th>
+                    <th colspan="3" class="filter-group-5">ABC</th>
+                    <th colspan="2" class="filter-hidden">Teste</th>
+                    <th colspan="4" class="filter-group-6">TESTE02</th>
+                </tr>
+                <tr>
+                    <th class="filter-group-1">Nome</th>
+                    <th class="filter-group-1">Idade</th>
+                    
+                    <th class="filter-group-2">CPF</th>
+                    <th class="filter-group-2">RG</th>
+                    
+                    <th class="filter-group-3 hidden">Teste</th>
+                    <th class="filter-group-3 hidden">Teste 02</th>
+                    
+                    <th class="filter-group-4 hidden" style="display: none;">Categoria</th>
+
+                    <th class="filter-group-5">AB1</th>
+                    <th class="filter-group-5">AB2</th>
+                    <th class="filter-group-5">AB3</th>
+
+                    <th class="filter-hidden">Teste</th>
+                    <th class="filter-hidden">Teste</th>
+
+                    <th class="filter-group-6">TESTE04</th>
+                    <th class="filter-group-6">TESTE05</th>
+                    <th class="filter-group-6">TESTE06</th>
+                    <th class="filter-group-6">TESTE07</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+                <tr>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td class="filter-hidden">
+                        <button>Click</button>
+                    </td>
+                    <td>
+                        João
+                    </td>
+                    <td>
+                        30
+                    </td>
+                    <td>
+                        11111111111
+                    </td>
+                    <td>
+                        00000000000
+                    </td>
+                    <td class="hidden">
+                        Registro 2
+                    </td>
+                    <td class="hidden">
+                        Registro 3
+                    </td>
+                    <td class="hidden">
+                        categoria
+                    </td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                    <td>TESTE02</td>
+                    <td>AB1</td>
+                    <td>AB2</td>
+                    <td>AB3</td>
+                    <td>TESTE02</td>
+                </tr>
+
+            </tbody>
+        </table>
+        
+        <script src="index.js" defer></script>
+    </body>
+</html>
